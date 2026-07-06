@@ -67,9 +67,25 @@ Dashboard screenshots are available in the **Dashboard Preview** folder.
 ## 🚀 Skills Demonstrated
 
 - Data Cleaning
+
+
 - Data Modeling
 - DAX Measures
 - KPI Development
 - Time Intelligence
 - Dashboard Design
 - Business Reporting
+
+
+
+# 📷 Dashboard Preview
+
+## KPI Dashboard - Page 1
+
+![KPI Dashboard Page 1](KPI_1.png)
+
+---
+
+## Time Intelligence Dashboard - Page 2
+
+![KPI Dashboard Page 2](KPI_2.png)
